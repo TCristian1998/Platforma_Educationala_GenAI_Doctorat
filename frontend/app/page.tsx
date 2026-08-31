@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import Link from "next/link";
 
 export default function Home() {
   useEffect(() => {
@@ -98,9 +99,9 @@ export default function Home() {
             </a>
           </nav>
 
-          <button className="rounded-full border border-[#d0b08a] px-5 py-2 text-sm text-[#d0b08a] transition hover:bg-[#d0b08a] hover:text-black">
+          <Link href="/login" className="rounded-full border border-[#d0b08a] px-5 py-2 text-sm text-[#d0b08a] transition hover:bg-[#d0b08a] hover:text-black">
             SIGN IN
-          </button>
+          </Link>
         </div>
       </header>
 
@@ -140,9 +141,9 @@ export default function Home() {
             </p>
 
             <div className="scroll-light scroll-delay-3 mt-10 flex flex-wrap gap-4">
-              <button className="rounded-full border border-[#cfa474] px-7 py-3 text-sm font-medium text-[#d5ae82] transition hover:bg-[#d0a776] hover:text-black">
-                START LEARNING
-              </button>
+            <Link href="/login" className="rounded-full border border-[#cfa474] px-7 py-3 text-sm font-medium text-[#d5ae82] transition hover:bg-[#d0a776] hover:text-black">
+              START LEARNING
+            </Link>
 
               <button className="rounded-full bg-[#d0a776] px-7 py-3 text-sm font-semibold text-black transition hover:bg-[#e3bd91]">
                 EXPLORE THE PLATFORM
